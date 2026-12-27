@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Playhead</title>
+  <meta name="description" content="Painel pessoal que mostra os números de vários canais do YouTube, um por vez.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<div class="folha">
+  <header>
+    <a class="marca" href="./"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="oklch(0.79 0.17 185)" d="M2 16h3v6H2zM7 13h3v12H7zM22 11h3v16h-3zM27 16h3v6h-3z"/><path fill="#f5f6f7" d="M10 3h12v5.5L17.5 13v17h-3V13L10 8.5z"/></svg>Playhead</a>
+  </header>
+  <main>
+    <h1>Meus canais do YouTube, um por vez</h1>
+    <p class="sub">O Playhead é o painel que fiz para acompanhar os números dos meus canais sem entrar em cada conta.</p>
+    <figure>
+      <img src="tela.jpg" width="1424" height="900" alt="Tela de um canal no Playhead: a lista de canais à esquerda e, ao lado, as visualizações dos últimos 28 dias.">
+      <figcaption>Os canais desta imagem são inventados.</figcaption>
+    </figure>
+
+    <h2>O que ele faz</h2>
+    <p>Uma vez por dia, o Playhead lê os números de cada canal nas APIs oficiais do YouTube: inscritos, visualizações, curtidas e quantidade de comentários, do canal e dos vídeos. Depois mostra a evolução dia a dia.</p>
+    <p>Ele só lê. Não publica, não responde comentários e não muda nada nos canais.</p>
+
+    <h2>Quem usa</h2>
+    <p>Só eu, com os meus próprios canais. O Playhead roda no meu computador, não tem cadastro e não está aberto para outras pessoas.</p>
+
+    <h2>Os dados do Google</h2>
+    <p>Para ler os números, o Playhead pede ao Google uma permissão de leitura do YouTube e do YouTube Analytics. A <a href="privacidade/">política de privacidade</a> diz o que é lido, onde fica guardado e como cortar o acesso.</p>
+  </main>
+  <footer>
+    <span>Feito por <a href="https://github.com/JeffNoCode">JeffNoCode</a></span>
+    <a href="privacidade/">Política de privacidade</a>
+  </footer>
+</div>
+</body>
+</html>
